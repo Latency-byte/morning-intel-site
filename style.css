@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; }
+body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; color: #1a1a1a; background: #fff; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #151515; } a { color: #8fb1ec; } }
+h1 { font-size: 1.7rem; line-height: 1.25; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+footer { margin-top: 3rem; font-size: .9rem; opacity: .8; }

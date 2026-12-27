@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Intel: Privacy Policy</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<h1>Morning Intel: Privacy Policy</h1>
+<p>Last updated: 28 December 2026</p>
+
+<p>Morning Intel is a personal, single-user dashboard. It is built and used by one person
+for their own mailbox. It is not offered to the public.</p>
+
+<h2>What it accesses</h2>
+<p>With the owner's permission, the app uses Google's read-only Gmail permission
+(<code>gmail.readonly</code>) to read the owner's own recent emails. It cannot send, delete,
+modify or label any email, and it cannot see anyone else's mailbox.</p>
+
+<h2>How it uses that data</h2>
+<ul>
+<li>It reads the sender, subject, labels and the first part of the plain-text body (up to
+1,500 characters) of recent emails.</li>
+<li>It sorts each email into a category (for example "needs action", "FYI" or "ignore") and
+shows the result on a private page that only the owner can reach on their home network.</li>
+</ul>
+
+<h2>Where the data goes</h2>
+<ul>
+<li><strong>Stored:</strong> on a Raspberry Pi in the owner's home, in a local database. It is
+not uploaded to any other service for storage.</li>
+<li><strong>Processed by Anthropic:</strong> to help sort emails, the sender, subject and the
+trimmed plain-text body are sent to Anthropic's API, which returns the category. Anthropic
+processes this under its own API terms and privacy policy.</li>
+<li><strong>Not shared or sold:</strong> the data is not sold, shared with advertisers or used
+for advertising.</li>
+</ul>
+
+<h2>Google API Services User Data Policy</h2>
+<p>Morning Intel's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Keeping and deleting data</h2>
+<p>Data stays in the local database until the owner deletes it. The owner can revoke the app's
+access at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and can
+delete all stored data by deleting the database file on the Pi.</p>
+
+<h2>Contact</h2>
+<p>Questions: open an issue at
+<a href="https://github.com/Latency-byte/morning-intel-site/issues">github.com/Latency-byte/morning-intel-site/issues</a>.</p>
+
+<footer><a href="../">Back to Morning Intel</a></footer>
+</body>
+</html>
